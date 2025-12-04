@@ -1,0 +1,6 @@
+co\edu\udistrtital\componentPattern\ecs\Entity.class
+co\edu\udistrital\componentPattern\app\GameMain.class
+co\edu\udistrtital\componentPattern\ecs\components\AttackComponent.class
+co\edu\udistrtital\componentPattern\ecs\components\HealthComponent.class
+co\edu\udistrtital\componentPattern\ecs\components\MovementComponent.class
+co\edu\udistrtital\componentPattern\ecs\Component.class
